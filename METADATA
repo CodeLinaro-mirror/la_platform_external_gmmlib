@@ -7,15 +7,15 @@ description: "The Intel(R) Graphics Memory Management Library provides device sp
 third_party {
   license_type: NOTICE
   last_upgrade_date {
-    year: 2025
-    month: 12
-    day: 5
+    year: 2026
+    month: 7
+    day: 20
   }
   identifier {
     type: "Git"
     value: "https://github.com/intel/gmmlib"
-    version: "d6571241f1d9663c1a4104962cf4e0816f0e6387"
-    closest_version: "intel-gmmlib-22.8.2"
+    version: "0246660b2ade17afc1c9c4c510368fa649ca809f"
+    closest_version: "intel-gmmlib-22.10.0"
     primary_source: true
   }
 }
